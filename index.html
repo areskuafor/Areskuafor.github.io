@@ -271,7 +271,7 @@ gtag('js',new Date());gtag('config','G-4QZ3QC3LW8');
         </div>
 
         <!-- AÇIK/KAPALI ROZETİ: sayfa altındaki script Türkiye saatine göre günceller -->
-        <div class="open-status" style="margin-top:18px"><i></i> Salı kapalı • 08:00 – 20:00</div>
+        <div class="open-status" style="margin-top:18px"><i></i> Salı kapalı • 08:00 – 19:00</div>
         <p style="margin-top:18px;font-size:13px;color:#999">📍 Ahi Evran · Şehit Polis Köksal Demirci Cd. · Kırşehir</p>
 
         <div class="hero-stats">
@@ -401,7 +401,7 @@ gtag('js',new Date());gtag('config','G-4QZ3QC3LW8');
     <div class="kicker" style="color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800">Sık Sorulan Sorular</div>
     <h2>Merak ettikleriniz.</h2>
     <details><summary>Randevu nasıl alabilirim?</summary><p><a href="/randevu.html" style="color:var(--gold);text-decoration:underline;">Randevu formunu</a> doldurup WhatsApp'tan talebinizi gönderebilirsiniz. Randevu, salon tarafından onaylandığında kesinleşir.</p></details>
-    <details><summary>Salı günü açık mısınız?</summary><p>Hayır. Salı günleri kapalıyız. Diğer günler 08:00 – 20:00 arasında hizmet veriyoruz.</p></details>
+    <details><summary>Salı günü açık mısınız?</summary><p>Hayır. Salı günleri kapalıyız. Diğer günler 08:00 – 19:00 arasında hizmet veriyoruz.</p></details>
     <details><summary>Mikro kaynak için önceden görüşmek gerekir mi?</summary><p>Saçınızın mevcut durumu ve istediğiniz görünüm hakkında ön bilgi almak, uygulamanın planlanmasına yardımcı olur.</p></details>
     <details><summary>Makyaj hizmeti veriyor musunuz?</summary><p>Evet. Gelin, nişan, gece ve porselen makyaj ile günlük makyaj uygulamaları yapıyoruz. Ayrıntılar için <a href="/makyaj.html" style="color:var(--gold);text-decoration:underline;">makyaj sayfamızı</a> inceleyebilirsiniz.</p></details>
     <details><summary>Hizmet fiyatlarını nasıl öğrenebilirim?</summary><p>İşlemin türü ve saçın mevcut durumuna göre değişebileceğinden güncel bilgi için WhatsApp üzerinden iletişime geçebilirsiniz.</p></details>
@@ -427,15 +427,15 @@ gtag('js',new Date());gtag('config','G-4QZ3QC3LW8');
       <div class="card hours">
         <h3>🕒 Çalışma Saatleri</h3>
         <!-- AÇIK/KAPALI ROZETİ: sayfa altındaki script Türkiye saatine göre günceller -->
-        <div class="open-status"><i></i> Salı kapalı • 08:00 – 20:00</div>
+        <div class="open-status"><i></i> Salı kapalı • 08:00 – 19:00</div>
         <div aria-label="Çalışma saatleri" class="hours-table">
-          <div class="hours-row"><div class="hours-day">Pazartesi</div><div class="hours-time">08:00 – 20:00</div></div>
+          <div class="hours-row"><div class="hours-day">Pazartesi</div><div class="hours-time">08:00 – 19:00</div></div>
           <div class="hours-row closed"><div class="hours-day">Salı</div><div class="hours-time">Kapalı</div></div>
-          <div class="hours-row"><div class="hours-day">Çarşamba</div><div class="hours-time">08:00 – 20:00</div></div>
-          <div class="hours-row"><div class="hours-day">Perşembe</div><div class="hours-time">08:00 – 20:00</div></div>
-          <div class="hours-row"><div class="hours-day">Cuma</div><div class="hours-time">08:00 – 20:00</div></div>
-          <div class="hours-row"><div class="hours-day">Cumartesi</div><div class="hours-time">08:00 – 20:00</div></div>
-          <div class="hours-row"><div class="hours-day">Pazar</div><div class="hours-time">08:00 – 20:00</div></div>
+          <div class="hours-row"><div class="hours-day">Çarşamba</div><div class="hours-time">08:00 – 19:00</div></div>
+          <div class="hours-row"><div class="hours-day">Perşembe</div><div class="hours-time">08:00 – 19:00</div></div>
+          <div class="hours-row"><div class="hours-day">Cuma</div><div class="hours-time">08:00 – 19:00</div></div>
+          <div class="hours-row"><div class="hours-day">Cumartesi</div><div class="hours-time">08:00 – 19:00</div></div>
+          <div class="hours-row"><div class="hours-day">Pazar</div><div class="hours-time">08:00 – 19:00</div></div>
         </div>
       </div>
     </div>
@@ -466,7 +466,7 @@ gtag('js',new Date());gtag('config','G-4QZ3QC3LW8');
 <script>
 (function () {
   var OPEN_MIN   = 8 * 60;    // 08:00
-  var CLOSE_MIN  = 20 * 60;   // 20:00
+  var CLOSE_MIN  = 20 * 60;   // 19:00
   var CLOSED_DAY = 2;         // Kapalı gün: 0=Pazar, 1=Pazartesi, 2=Salı ...
 
   var DAY_IDX = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
@@ -507,8 +507,8 @@ gtag('js',new Date());gtag('config','G-4QZ3QC3LW8');
 
     if (isOpen) {
       text = (CLOSE_MIN - mins <= 60)
-        ? 'Şu an açık • 20:00\'ye kadar'
-        : 'Şu an açık • 08:00 – 20:00';
+        ? 'Şu an açık • 19:00\'ye kadar'
+        : 'Şu an açık • 08:00 – 19:00';
     } else if (t.day === CLOSED_DAY) {
       text = 'Bugün kapalıyız • Yarın 08:00\'de açılıyoruz';
     } else if (mins < OPEN_MIN) {
